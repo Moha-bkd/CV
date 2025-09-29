@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV NOM PRENOM</title>
+  <style>
+    body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #E6F2FA;
+  margin: 0;
+  padding: 0;
+  color: #300;
+}
+
+.cv-container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.left-column {
+  background-color: #77b5fe;
+  color: white;
+  flex: 1 1 30%;
+  padding: 30px;
+}
+
+.left-column h2 {
+  font-size: 22px;
+  margin-top: 20px;
+  color: #EAF2F8;
+}
+
+.right-column {
+  flex: 1 1 70%;
+  padding: 30px;
+}
+
+.name {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.title {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #D6EAF8;
+}
+
+h3 {
+  border-bottom: 2px solid #4A90E2;
+  padding-bottom: 5px;
+  margin-top: 30px;
+  color: #2C3E50;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.info, .skills, .contact {
+  margin-bottom: 20px;
+}
+
+.tag {
+  background-color: #AED6F1;
+  color: #1B4F70;
+  padding: 5px 10px;
+  margin: 5px 5px 0 0;
+  display: inline-block;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+@media screen and (max-width: 768px) {
+  .cv-container {
+    flex-direction: column;
+  }
+  .left-column, .right-column {
+    flex: 1 1 100%;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="cv-container">
+    <div class="left-column">
+      <div class="name">Mohamed Boukdir</div>
+      <div class="title">Élève en Seconde MTNE</div>
+      
+      <div class="info">
+        <h2>Contact</h2>
+        <p><strong>Email :</strong> mboukdir329@gmail.com</p>
+        <p><strong>Téléphone :</strong> 07 82 70 88 11</p>
+        <p><strong>Adresse :</strong> 246 Boulevard Henri Martel, 62210 Avion</p>
+      </div>
+
+      <div class="skills">
+        <h2>Compétences</h2>
+        <div class="tag">Rigoureux</div>
+        <div class="tag">Respectueux</div>
+        <div class="tag">Implication</div>
+        <div class="tag">Travail en équipe</div>
+      </div>
+    </div>
+
+    <div class="right-column">
+      <h3>Formation</h3>
+      <p><strong>Lycée Henri Darras – Liévin</strong><br>
+      Seconde Métiers des Transitions Numériques et Énergétiques (MTNE)<br>
+      2025 - 2026</p>
+
+      <h3>Expériences</h3>
+      <p><strong>Stage d’observation en Coiffure</strong><br>
+      Janvier 2025 – 1 semaine<br>
+      Accueille de la clientèle et nettoyage.</p>
+      Titulaire du Brevet des collèges avec mention.</p>
+      Certification pix.</p>
+      ASRR1 et 2.</p>
+
+      <h3>Centres d’intérêt</h3>
+      <ul>
+        <li>Bricolage</li>
+        <li>Musique</li>
+        <li>Réseau sociaux</li>
+      </ul>
+    </div>
+  </div>
+
+</body>
+</html>
